@@ -12,4 +12,19 @@
     <string name="search_icon">Recherche</string>
     <string name="list_empty">Aucun résultat</string>
     <string name="show_thumbnail">Affiche de %1$s</string>
+
+    <!-- Écran fiche -->
+    <string name="back">Retour</string>
+    <string name="detail_image">Image de %1$s</string>
+    <string name="detail_start">Début : %1$s</string>
+    <string name="detail_end">Fin : %1$s</string>
+    <string name="detail_ongoing">en cours</string>
+    <string name="detail_unknown">inconnu</string>
+    <string name="detail_runtime">%1$d min / épisode</string>
+    <string name="detail_rating">Note : %1$s / 10</string>
+    <string name="detail_next_episode">Prochain épisode</string>
+    <string name="detail_next_episode_info">Saison %1$d, épisode %2$d · %3$s</string>
+    <string name="detail_gallery_image">Image de la galerie</string>
+    <string name="detail_season">Saison %1$d</string>
+    <string name="detail_episode_line">%1$d · %2$s</string>
 </resources>
