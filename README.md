@@ -75,8 +75,6 @@ com.example.seriestrack
 - `ShowDetailViewModel` lit le permalink avec `savedStateHandle.toRoute<ShowDetail>()`.
 - Aucune persistance (ni base de données, ni DataStore, ni SharedPreferences).
 
-## Bonus réalisés
-Aucun.
 
 ## Répartition du travail
 _À compléter (qui a fait quoi : écran liste, fiche, données, README, vidéo…)._
