@@ -5,8 +5,8 @@ Les données viennent de l'API publique [EpisoDate](https://www.episodate.com/ap
 
 
 ## Membres
- - Mathias Francois (matysekf99)    
- - Alexis Gardy
+ - FRANCOIS Mathias (matysekf99)    
+ - GARDY Alexis
 
 ## Fonctionnalités
 **Écran 1 – Liste des séries**
@@ -98,7 +98,7 @@ com.example.seriestrack
 
 
 ## Répartition du travail
-Tous les commits de ce dépôt ont été faits depuis le compte GitHub de Mathias François (matysekf99) : Alexis a eu un problème technique avec son ordinateur et n'a pas pu pousser de code depuis sa machine.
+Tous les commits de ce dépôt ont été faits depuis le compte GitHub de Mathias (matysekf99) : Alexis a eu un problème technique avec son ordinateur et n'a pas pu pousser de code depuis sa machine.
 
 
 ## Lancer le projet
