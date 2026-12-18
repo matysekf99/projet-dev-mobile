@@ -4,6 +4,10 @@ Application Android (Kotlin, Jetpack Compose, Material 3) de suivi de séries TV
 Les données viennent de l'API publique [EpisoDate](https://www.episodate.com/api) et ne sont pas enregistrées sur l'appareil.
 
 
+## Membres
+Mathias Francois (matysekf99)
+Alexis Gardy
+
 ## Fonctionnalités
 **Écran 1 – Liste des séries**
 - Barre de recherche avec icône pour effacer (effacer ramène aux séries populaires).
