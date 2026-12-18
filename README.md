@@ -22,8 +22,25 @@ Les données viennent de l'API publique [EpisoDate](https://www.episodate.com/ap
 - Bouton retour, états chargement et erreur.
 
 
+## Captures d'écran
+| Liste des séries | Pagination (page suivante chargée) |
+|---|---|
+| ![Liste](screenshots/01-liste.png) | ![Pagination](screenshots/02-pagination.png) |
+
+| Recherche « arrow » | Aucun résultat |
+|---|---|
+| ![Recherche](screenshots/03-recherche.png) | ![Aucun résultat](screenshots/04-aucun-resultat.png) |
+
+| Fiche : infos, genres, description | Fiche : galerie et épisodes par saison |
+|---|---|
+| ![Fiche](screenshots/05-fiche-infos.png) | ![Épisodes](screenshots/06-fiche-episodes.png) |
+
+| Fiche : prochain épisode | État d'erreur avec « Réessayer » |
+|---|---|
+| ![Prochain épisode](screenshots/07-prochain-episode.png) | ![Erreur](screenshots/08-erreur.png) |
+
 ## Démonstration
-- Vidéo : _lien à ajouter_
+- Vidéo de démonstration (2 min 15) : [video/demo-seriestrack.mp4](video/demo-seriestrack.mp4)
 - APK de debug : voir la section « Releases » du dépôt.
 
 ## Étape 0 – Structure JSON relevée
@@ -79,12 +96,12 @@ com.example.seriestrack
 - `ShowDetailViewModel` lit le permalink avec `savedStateHandle.toRoute<ShowDetail>()`.
 - Aucune persistance (ni base de données, ni DataStore, ni SharedPreferences).
 
+## Bonus réalisés
+Aucun.
 
 ## Répartition du travail
-Tous les commits de ce dépôt ont été faits depuis le compte GitHub de François (matysekf99) : Alexis a eu un problème technique avec son ordinateur et n'a pas pu pousser de code depuis sa machine.
+Tous les commits de ce dépôt ont été faits depuis le compte GitHub de Mathias François (matysekf99) : Alexis a eu un problème technique avec son ordinateur et n'a pas pu pousser de code depuis sa machine.
 
-- **François** : création du projet, développement de l'application, commits.
-- **Alexis** : _à compléter avec sa contribution réelle (par exemple : relecture et compréhension du code, tests sur l'émulateur, captures d'écran, vidéo)._
 
 ## Lancer le projet
 Ouvrir le dossier dans Android Studio, laisser la synchronisation Gradle se terminer, puis lancer l'application `app` sur un émulateur ou un téléphone (minSdk 24, connexion Internet requise).
