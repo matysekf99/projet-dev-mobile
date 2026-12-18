@@ -1,3 +1,15 @@
 <resources>
     <string name="app_name">SeriesTrack</string>
+
+    <!-- Commun -->
+    <string name="loading">Chargement…</string>
+    <string name="error_generic">Une erreur est survenue. Vérifiez votre connexion et réessayez.</string>
+    <string name="retry">Réessayer</string>
+
+    <!-- Écran liste -->
+    <string name="search_placeholder">Rechercher une série…</string>
+    <string name="search_clear">Effacer la recherche</string>
+    <string name="search_icon">Recherche</string>
+    <string name="list_empty">Aucun résultat</string>
+    <string name="show_thumbnail">Affiche de %1$s</string>
 </resources>
