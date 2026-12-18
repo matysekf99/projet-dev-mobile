@@ -3,9 +3,6 @@
 Application Android (Kotlin, Jetpack Compose, Material 3) de suivi de séries TV, réalisée pour le projet noté de développement mobile (ESILV A5).
 Les données viennent de l'API publique [EpisoDate](https://www.episodate.com/api) et ne sont pas enregistrées sur l'appareil.
 
-## Membres du binôme
-- François Matysek (matysekf99)
-- _À compléter : nom et pseudo GitHub du second membre_
 
 ## Fonctionnalités
 **Écran 1 – Liste des séries**
@@ -20,8 +17,6 @@ Les données viennent de l'API publique [EpisoDate](https://www.episodate.com/ap
 - Épisodes groupés par saison avec un `stickyHeader` par saison, dans une seule `LazyColumn`.
 - Bouton retour, états chargement et erreur.
 
-## Captures d'écran
-_À ajouter : écran liste, recherche, fiche détaillée (dossier `screenshots/`)._
 
 ## Démonstration
 - Vidéo : _lien à ajouter_
