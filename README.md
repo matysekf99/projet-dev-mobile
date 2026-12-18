@@ -96,8 +96,6 @@ com.example.seriestrack
 - `ShowDetailViewModel` lit le permalink avec `savedStateHandle.toRoute<ShowDetail>()`.
 - Aucune persistance (ni base de données, ni DataStore, ni SharedPreferences).
 
-## Bonus réalisés
-Aucun.
 
 ## Répartition du travail
 Tous les commits de ce dépôt ont été faits depuis le compte GitHub de Mathias François (matysekf99) : Alexis a eu un problème technique avec son ordinateur et n'a pas pu pousser de code depuis sa machine.
