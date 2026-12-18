@@ -5,8 +5,8 @@ Les données viennent de l'API publique [EpisoDate](https://www.episodate.com/ap
 
 
 ## Membres
-Mathias Francois (matysekf99)
-Alexis Gardy
+ - Mathias Francois (matysekf99)    
+ - Alexis Gardy
 
 ## Fonctionnalités
 **Écran 1 – Liste des séries**
