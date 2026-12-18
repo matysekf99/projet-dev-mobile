@@ -81,7 +81,10 @@ com.example.seriestrack
 
 
 ## Répartition du travail
-_À compléter (qui a fait quoi : écran liste, fiche, données, README, vidéo…)._
+Tous les commits de ce dépôt ont été faits depuis le compte GitHub de François (matysekf99) : Alexis a eu un problème technique avec son ordinateur et n'a pas pu pousser de code depuis sa machine.
+
+- **François** : création du projet, développement de l'application, commits.
+- **Alexis** : _à compléter avec sa contribution réelle (par exemple : relecture et compréhension du code, tests sur l'émulateur, captures d'écran, vidéo)._
 
 ## Lancer le projet
 Ouvrir le dossier dans Android Studio, laisser la synchronisation Gradle se terminer, puis lancer l'application `app` sur un émulateur ou un téléphone (minSdk 24, connexion Internet requise).
